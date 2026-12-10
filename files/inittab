@@ -1,0 +1,5 @@
+id:5:initdefault:
+
+si::sysinit:/etc/init.d/dom1-mount-virtual
+
+hvc0:12345:respawn:/sbin/getty -n -l /bin/sh 115200 hvc0 vt102

@@ -1,0 +1,8 @@
+#!/bin/sh
+
+if [ ! -p /dev/initctl ]; then
+    rm -f /dev/initctl
+    /bin/mknod -m 600 /dev/initctl p
+fi
+
+exec /sbin/init.sysvinit
